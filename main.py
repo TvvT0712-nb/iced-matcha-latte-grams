@@ -1,13 +1,19 @@
-"""Write one short iced matcha latte recipe, in grams, to /output/entry.txt."""
+"""Write one short iced matcha latte recipe, in grams, to /output/entry.txt.
+
+Revision angle: a ratio-locked cafe formula (1:15 matcha:water,
+1:45 matcha:milk) instead of a weak, honey-sweetened drink. Every
+quantity is a round gram number a home scale can hit, the whisk and
+layer steps are labelled in making order, and the single tip is the
+ratio itself rather than a repeated temperature.
+"""
 
 import os
 
-RECIPE = """Iced Matcha Latte, in grams (1 glass)
-3g ceremonial matcha, 50g water, 180g cold whole milk, 10g honey, 120g ice.
-1. Sift matcha into a bowl. Add 80°C water and whisk in a fast W motion for 20 seconds, until smooth and finely foamed; whisk in the honey.
-2. Fill a tall glass with the ice, pour in the cold milk, then slowly pour the matcha over the ice so it floats in a green layer.
-3. Stir before drinking.
-Tip: 80°C, never boiling—hotter water makes matcha bitter and dull.
+RECIPE = """Iced matcha latte
+4g ceremonial matcha, 60g water, 180g cold whole milk, 10g sugar, ice.
+Whisk: sift matcha in a bowl, add sugar and 75°C water, whisk fast in a W 30 seconds until glossy, foamy and clump-free.
+Layer: fill a tall glass with ice, add milk, pour matcha slowly over the ice for a green layer; stir to drink.
+Tip: 1:15 matcha:water, 1:45 matcha:milk — scale both; never water alone.
 """
 
 
